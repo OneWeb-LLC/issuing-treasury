@@ -33,7 +33,7 @@ Each app has its own `package.json` and `vercel-build` script (`prisma generate 
 
 ## Required environment (Production + Preview)
 
-Copy from the app’s `.env.example` (for `_base`, see `_base/.env.example`).
+Copy from the app’s `.env.example` (for `_base`, see `_base/.env.example`). **One OS / constellation keys** are synced from the main `oweb` Vercel project (same set as `locus-oweb`, `docuseal-oweb`): `SUPABASE_*`, `NEXT_PUBLIC_SUPABASE_*`, `NEXT_PUBLIC_OWEB_*`, `OWEB_BUILD_HEAP_MB`.
 
 | Variable | Purpose |
 |---|---|
